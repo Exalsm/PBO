@@ -16,9 +16,12 @@ tidak memberikan break pada catch setelah program selesai, Solusi nya bisa di ta
 
 # Soal 4:
 ketika jumlah < 0:
+Output:
 Terjadi Kesalahan: Jumlah Penarikan Harus lebih dari 0
 
-ketika jumlah > Saldo;
+ketika jumlah > Saldo:
+Output:
+Terjadi Kesalahan: Saldo tidak Mencukupi
 # Soal 5:
 - ketika benar inputnya:
 Masukan Angka 1: 4

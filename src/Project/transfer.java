@@ -1,9 +1,9 @@
 package Project;
 
 class transfer extends payment {
-    private double saldo = 5000000;
+    private long saldo = 50_000_000;
 
-    transfer(String pemilik, double pembayaran) {
+    transfer(String pemilik, long pembayaran) {
         super(pemilik, pembayaran);
     }
 
@@ -11,7 +11,8 @@ class transfer extends payment {
         System.out.println("Saldo Anda: " + saldo);
     }
 
-    void prosesTransfer(double uang) {
+    @Override//polymorphsm
+    void prosesBayar(long uang) {
         if (uang > pembayaran) {
             System.out.println("\nNominal Transfer Anda lebih, Silahkan Memasukan Jumlah nominal yang pas!");
         } else if (uang < pembayaran) {
